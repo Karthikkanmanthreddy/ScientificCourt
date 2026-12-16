@@ -6,7 +6,7 @@
 **Project Type:** Multi-Agent AI Application
 
 ### Team Members
-1. Karthik Reddy Kanmanth
+1. Karthik Reddy Kanmanthreddy
 2. Saresh Guniganti
 3. Sharath Kale
 
